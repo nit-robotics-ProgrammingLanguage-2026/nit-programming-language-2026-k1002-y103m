@@ -20,7 +20,6 @@ int main(void)
             total += mat[r][c];
         }
     }
-    
     printf("row:");
     for (r = 0; r < ROWS; r++) {
         printf(" %d", row_sum[r]);
